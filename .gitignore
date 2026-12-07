@@ -24,3 +24,7 @@ greybox_tmp/
 *.sopcinfo
 *~
 Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
