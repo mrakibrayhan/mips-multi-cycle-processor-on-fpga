@@ -36,7 +36,8 @@ THESE CORES HAVE NO BRANCH DELAY SLOT.  The instruction after a branch or jump i
 PC + 8 in the link register.  So write a  nop  after every  jal / jalr  (or use --auto-nop, which inserts it for you);
 a branch or jump to the next-but-one word is where a function returns to.
 Memory map: .text = instruction ROM at 0x00000000;  .data = data RAM at 0x10000000.
-Stop rule of the cores: syscall, break, or  j .  (a jump to itself) halts the CPU.
+Stop rule of MIPS-MC: syscall, break, or a taken branch to itself  b .  (beq $zero, $zero, .) halts the CPU.
+A  j .  is an ordinary jump on MIPS-MC and loops forever (it does not halt).
 """
 import sys, re, argparse
 
