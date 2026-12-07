@@ -63,6 +63,7 @@ set_global_assignment -name SDC_FILE timing_constraints.sdc
 # Verilog files (all in the project folder) - complete list (Step 15)
 set_global_assignment -name VERILOG_FILE debounce.v
 set_global_assignment -name VERILOG_FILE seg7_decoder.v
+set_global_assignment -name VERILOG_FILE seg7_display.v
 set_global_assignment -name SYSTEMVERILOG_FILE mem_mips_mc.sv
 set_global_assignment -name VERILOG_FILE regfile_mips_mc.v
 set_global_assignment -name VERILOG_FILE alu_mips.v
