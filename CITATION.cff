@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this design, please cite it as below."
+title: "MIPS-compatible multi-cycle processor on FPGA (MIPS-MC)"
+type: software
+authors:
+  - family-names: "Rayhan"
+    given-names: "Md. Rakib"
+    orcid: "https://orcid.org/0009-0008-3995-0042"
+    affiliation: "North South University, Dhaka, Bangladesh"
+repository-code: "https://github.com/mrakibrayhan/mips-multi-cycle-processor-on-fpga"
+license: MIT
+keywords:
+  - MIPS
+  - multi-cycle processor
+  - FPGA
+  - Verilog
+  - Cyclone IV
