@@ -32,6 +32,7 @@ Synchronous-read M9K memories: dual-port ROM (1 M9K), byte-enable RAM (1 M9K), r
 - `mul_mips_mc.v`
 - `regfile_mips_mc.v`
 - `seg7_decoder.v`
+- `seg7_display.v`
 - `snapshot_mips_mc.v`
 - `top_cpu_mips_mc.v`
 - `timing_constraints.sdc`
